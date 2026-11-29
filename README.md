@@ -197,7 +197,7 @@ Check out my portfolio and competitive programming repositories:
 
 <p align="center">
 	<a href="https://mostafa-cse.github.io/" target="blank"><img align="center" src="https://img.shields.io/badge/Portfolio-mostafa--cse.github.io-c8a96e?style=for-the-badge&logo=googlechrome&logoColor=0a0a0b" alt="Md. Mostafa Kamal Portfolio" height="30"/></a>
-	            <a href="https://www.linkedin.com/in/m0stafa-kamal/" target="blank"><img align="center"
+	            <a href="https://www.linkedin.com/in/md-mostafa-kamal-just/" target="blank"><img align="center"
  src="https://img.shields.io/badge/linkedin-%231DA1F2.svg?style=for-the-badge&logo=linkedin&logoColor=white"
  alt="Mostafa" height="30"/></a>
 	            <a href="https://www.facebook.com/muhammadm0stafa/" target="blank"><img align="center"
