@@ -8,24 +8,31 @@
 </div>
 -->
 
-<h1 align="center">Hi , I'm Mostafa Kamal! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+<h1 align="center">Hi, I'm <a href="https://mostafa-cse.github.io/">Md. Mostafa Kamal</a>! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
 <!--write -->
 <p align="center">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&center=true&vCenter=true&random=true&width=435&lines=5%2B+IUPC+Participation+;NCPC+Finalist+;Expert+at+Codeforces;5+Stars+at+CodeChef;Full+Stack+Developer+" alt="Typing SVG" /></a>
 </p>
 <p align="center">
-	<img src="https://komarev.com/ghpvc/?username=mostafa-cse&label=Profile%20views&color=0047AB&style=plastic?" alt="mostafa-cse" /> 
+	<img src="https://komarev.com/ghpvc/?username=mostafa-cse&label=Profile%20views&color=0047AB&style=plastic?" alt="mostafa-cse" />
+</p>
+
+<p align="center">
+  <a href="https://mostafa-cse.github.io/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Md.%20Mostafa%20Kamal%20(JUST%20CSE)-c8a96e?style=for-the-badge&logo=googlechrome&logoColor=0a0a0b" alt="Md. Mostafa Kamal — JUST CSE Portfolio" />
+  </a>
 </p>
 
 ## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> About me
 
 <picture> <img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width = 450px, height = 400></picture>
  
-- 🏫: I am a student in the Department of Computer Science and Engineering at Jashore University of Science and Technology.
-- 🏆: 4× IUPC Participation
-- 🏆: 1× NCPC Finalist
-- 💻: I am a competitive programmer on Codeforces, AtCoder, LeetCode, CodeChef, and various other programming platforms.
+- 🏫: I am **Md. Mostafa Kamal**, a Computer Science and Engineering (**CSE**) student at **Jashore University of Science and Technology (JUST)**.
+- 🌐: Official Portfolio: **[Md. Mostafa Kamal — JUST CSE](https://mostafa-cse.github.io/)**
+- 🏆: 8+ IUPC Participations (#11 NWU CSE Fest, #16 Khulna Regional, #16 PSTU South Zone)
+- 🏆: NCPC Finalist (JU)
+- 💻: Software Engineer & Competitive Programmer (**Codeforces Expert · 1718**) on Codeforces, AtCoder, LeetCode, CodeChef, VJudge, and LightOJ.
 - 🧑‍🎓: I’m currently learning advanced topics.
   
   	- 🔰: Advanced Graph Algorithms
@@ -180,7 +187,8 @@
 
 ## <img src = "https://cdn.pixabay.com/animation/2023/04/14/11/37/11-37-27-253_512.gif" width = 25></img> Pined Some Important Repo
 
-Check out my competitive programming repositories:
+Check out my portfolio and competitive programming repositories:
+- 🌐 **[Md. Mostafa Kamal — Official Portfolio (JUST CSE)](https://mostafa-cse.github.io/)**: Projects, skills, achievements, and live CP stats
 - 🔗 [CP-Templates](https://github.com/mostafa-cse/Most-Using-Templates-from-Different-Sources-)
 - 🔗 [ICPC-Notebooks](https://github.com/mostafa-cse/ICPC-NoteBook)
 - 🔗 [OnlineJudge-Solutions](https://codolio.com/profile/M0stafa/problemSolving)
@@ -188,7 +196,8 @@ Check out my competitive programming repositories:
 ## <picture><img src = "https://i.giphy.com/3pUjZpkzQI5gmxcchP.webp" height = 37, width = 40px></picture> Connect with me
 
 <p align="center">
-	<a href="https://www.linkedin.com/in/m0stafa-kamal/" target="blank"><img align="center"
+	<a href="https://mostafa-cse.github.io/" target="blank"><img align="center" src="https://img.shields.io/badge/Portfolio-mostafa--cse.github.io-c8a96e?style=for-the-badge&logo=googlechrome&logoColor=0a0a0b" alt="Md. Mostafa Kamal Portfolio" height="30"/></a>
+	            <a href="https://www.linkedin.com/in/m0stafa-kamal/" target="blank"><img align="center"
  src="https://img.shields.io/badge/linkedin-%231DA1F2.svg?style=for-the-badge&logo=linkedin&logoColor=white"
  alt="Mostafa" height="30"/></a>
 	            <a href="https://www.facebook.com/muhammadm0stafa/" target="blank"><img align="center"
@@ -204,7 +213,7 @@ Check out my competitive programming repositories:
 
 <div align = "center">
 	
-Credit: [M0stafa](https://github.com/mostafa-cse)
+Portfolio: [Md. Mostafa Kamal (JUST CSE)](https://mostafa-cse.github.io/) · GitHub: [mostafa-cse](https://github.com/mostafa-cse)
 
-Last Edited on: 14/05/2025
+Last Edited on: 29/11/2026
 </div>
